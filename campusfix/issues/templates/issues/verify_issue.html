@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h4>Verify Issue</h4>
+
+<p><b>{{ issue.title }}</b></p>
+<p>{{ issue.description }}</p>
+
+<form method="post">
+    {% csrf_token %}
+    <textarea class="form-control mb-2" name="verification_note"
+              placeholder="Verification notes" required></textarea>
+
+    <button class="btn btn-warning">Verify</button>
+</form>
+
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>My Issues</h3>
+    <a href="/issues/report/" class="btn btn-primary">
+        Report New Issue
+    </a>
+</div>
+
+{% if issues %}
+    {% for i in issues %}
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5>{{ i.title }}</h5>
+            <p>{{ i.description }}</p>
+
+            <p class="mb-1">
+                <strong>Location:</strong>
+                {{ i.building }} - {{ i.room }}
+            </p>
+
+            <span class="badge bg-info">
+                {{ i.status }}
+            </span>
+        </div>
+    </div>
+    {% endfor %}
+{% else %}
+    <div class="alert alert-info">
+        No issues reported yet. Click <b>Report New Issue</b> to create one.
+    </div>
+{% endif %}
+
+{% endblock %}

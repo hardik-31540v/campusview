@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4>Report Issue</h4>
+
+<form method="post">{% csrf_token %}
+<input class="form-control mb-2" name="title" placeholder="Issue Title">
+<textarea class="form-control mb-2" name="description"></textarea>
+<input class="form-control mb-2" name="building" placeholder="Building">
+<input class="form-control mb-2" name="room" placeholder="Room / Floor">
+<input type="hidden" name="latitude" id="lat">
+<input type="hidden" name="longitude" id="lon">
+<button type="button" class="btn btn-secondary mb-2" onclick="getLoc()">Use GPS</button>
+<button class="btn btn-success w-100">Submit</button>
+</form>
+
+<script>
+function getLoc(){
+navigator.geolocation.getCurrentPosition(p=>{
+document.getElementById('lat').value=p.coords.latitude;
+document.getElementById('lon').value=p.coords.longitude;
+alert("Location captured");
+});
+}
+</script>
+{% endblock %}

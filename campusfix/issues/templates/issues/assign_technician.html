@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h4>Assign Technician</h4>
+
+<p><b>{{ issue.title }}</b></p>
+
+<form method="post">
+    {% csrf_token %}
+    <input class="form-control mb-2" name="technician"
+           placeholder="Technician Name" required>
+
+    <button class="btn btn-primary">Assign</button>
+</form>
+
+{% endblock %}

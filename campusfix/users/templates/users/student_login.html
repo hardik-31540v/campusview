@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5 col-lg-4">
+        <div class="card shadow border-0">
+            <div class="card-body p-4">
+
+                <div class="text-center mb-3">
+                    <h3 class="fw-bold text-primary">CampusFix</h3>
+                    <p class="text-muted mb-0">Student Login</p>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <input type="text" name="username" class="form-control mb-2" placeholder="Username" required>
+                    <input type="password" name="password" class="form-control mb-2" placeholder="Password" required>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Login
+                    </button>
+                </form>
+
+                <div class="text-center mt-3">
+                    <a href="/users/register/">New student? Register</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

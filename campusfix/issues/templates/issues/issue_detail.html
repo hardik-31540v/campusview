@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Issue Timeline</h3>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5>{{ issue.title }}</h5>
+        <p>{{ issue.description }}</p>
+        <p><b>Location:</b> {{ issue.building }} - {{ issue.room }}</p>
+        <span class="badge bg-info">{{ issue.status }}</span>
+    </div>
+</div>
+
+<ul class="list-group">
+    {% for h in history %}
+    <li class="list-group-item">
+        <div class="d-flex justify-content-between">
+            <strong>{{ h.status }}</strong>
+            <small class="text-muted">{{ h.timestamp }}</small>
+        </div>
+
+        {% if h.note %}
+            <p class="mb-1">{{ h.note }}</p>
+        {% endif %}
+
+        <small class="text-muted">
+            Updated by: {{ h.updated_by.username }}
+        </small>
+    </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

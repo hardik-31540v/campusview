@@ -1,0 +1,141 @@
+/* =========================
+   Global Styles
+========================= */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f4f6f8, #e9eef3);
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* =========================
+   Headings
+========================= */
+
+h1, h2, h3, h4 {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+    border-radius: 12px;
+}
+
+.card-body {
+    padding: 1.75rem;
+}
+
+/* =========================
+   Forms
+========================= */
+
+.form-control {
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   Links
+========================= */
+
+a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Tables (Admin Dashboard)
+========================= */
+
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* =========================
+   Status Badges
+========================= */
+
+.badge {
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 6px;
+}
+
+/* =========================
+   Alerts
+========================= */
+
+.alert {
+    border-radius: 8px;
+}
+
+/* =========================
+   Footer / Small Text
+========================= */
+
+small, .text-muted {
+    font-size: 13px;
+}

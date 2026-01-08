@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h4>Student Registration</h4>
+<form method="post">{% csrf_token %}
+<input class="form-control mb-2" name="name" placeholder="Full Name">
+<input class="form-control mb-2" name="department" placeholder="Department">
+<input class="form-control mb-2" name="year" type="number" min="1" max="4"
+       placeholder="Year (1, 2, 3, 4)" required>
+
+<input class="form-control mb-2" name="roll" placeholder="Roll Number">
+<input class="form-control mb-2" name="batch" placeholder="Batch Year">
+<input class="form-control mb-2" name="email" placeholder="Email">
+<button class="btn btn-success">Register</button>
+</form>
+{% endblock %}
